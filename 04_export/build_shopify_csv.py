@@ -7,22 +7,23 @@ def main():
  content=Path(a.content_dir); images=Path(a.images_dir); base=a.image_base_url.rstrip('/')
  files={json.loads(x.read_text(encoding='utf-8'))['handle']:x for x in content.glob('*.json')}
  plan=json.loads(Path(a.plan_file).read_text(encoding='utf-8')); order=[]
- for x in plan.get('products',[]):
+ for x in (plan.get('top5') or plan.get('products') or []):
   if x.get('handle') in files: order.append(x['handle'])
  order += sorted(set(files)-set(order)); seen=set(); rows=[]; manifest=[]; skus=set()
  for handle in order:
   if handle in seen: raise ValueError(f'duplicate handle: {handle}')
   seen.add(handle); d=json.loads(files[handle].read_text(encoding='utf-8')); variants=d.get('variants',[])
-  imgs=[]
-  for f in sorted((images/handle).glob('*.png')):
-   try: pos=int(f.name[:2])
-   except ValueError: continue
-   imgs.append({'position':pos,'filename':f.name,'path':f})
+  imgs=[]; referenced={x['filename'] for x in d.get('images',[])}
+  actual={f.name for f in (images/handle).glob('*.png')}
+  extra=actual-referenced
+  if extra: raise ValueError(f'extra unreferenced PNGs for {handle}: {sorted(extra)}')
+  for spec in sorted(d.get('images',[]),key=lambda x:x['position']):
+   f=images/handle/spec['filename']
+   if not f.is_file(): raise FileNotFoundError(f)
+   imgs.append({'position':spec['position'],'filename':spec['filename'],'path':f,'alt':spec['alt_text']})
   if len({x['position'] for x in imgs})!=len(imgs) or any(x['position'] not in range(1,6) for x in imgs): raise ValueError(f'invalid image positions: {handle}')
-  imgs.sort(key=lambda x:x['position']); altbase=d['title']
   for im in imgs:
-   if not im['path'].is_file(): raise FileNotFoundError(im['path'])
-   im['url']=f'{base}/{handle}/{im["filename"]}'; im['alt']=f'{altbase} - image {im["position"]}'
+   im['url']=f'{base}/{handle}/{im["filename"]}'
    manifest.append({'file':f'03_images/{handle}/{im["filename"]}','handle':handle,'position':im['position'],'alt_text':im['alt'],'file_size_bytes':im['path'].stat().st_size,'image_src':im['url']})
   for v in variants:
    if v['sku'] in skus: raise ValueError(f'duplicate SKU: {v["sku"]}')
