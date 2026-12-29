@@ -170,6 +170,7 @@ def main() -> None:
 
         opts = d.get("options", [])
         active_imgs = [] if a.no_images else imgs
+        img_url_by_pos = {im["position"]: im["url"] for im in active_imgs}
         n = max(len(variants), len(active_imgs))
 
         for i in range(n):
@@ -197,6 +198,8 @@ def main() -> None:
                 )
             if i < len(variants):
                 v = variants[i]
+                v_img_pos = v.get("variant_image_position")
+                v_img_url = img_url_by_pos.get(v_img_pos, "") if v_img_pos else ""
                 r.update(
                     {
                         "Option1 Value": v.get("option1_value", ""),
@@ -214,6 +217,7 @@ def main() -> None:
                         "Variant Compare At Price": money(v["compare_at_price"]),
                         "Variant Requires Shipping": "TRUE",
                         "Variant Taxable": "TRUE",
+                        "Variant Image": v_img_url,
                         "Variant Weight Unit": v.get("weight_unit", "g"),
                     }
                 )

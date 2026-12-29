@@ -10,6 +10,7 @@ Exit 0 when every hard check passes. Exit 1 when any hard check fails.
 
 from __future__ import annotations
 
+import argparse
 import csv
 import html
 import io
@@ -20,9 +21,20 @@ import subprocess
 import sys
 import tempfile
 import urllib.parse
+import urllib.request
 from datetime import datetime
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
+
+OFFICIAL_PET_TAXONOMY = {
+    "Animals & Pet Supplies > Pet Supplies > Cat Supplies > Cat Litter > Cat Litter Boxes",
+    "Animals & Pet Supplies > Pet Supplies > Pet Bowls, Feeders & Waterers > Water Fountains",
+    "Animals & Pet Supplies > Pet Supplies > Pet Bowls, Feeders & Waterers > Automatic Feeders",
+    "Animals & Pet Supplies > Pet Supplies > Pet Collars & Harnesses > Harnesses",
+    "Animals & Pet Supplies > Pet Supplies > Pet Bowls, Feeders & Waterers > Slow Feeder Bowls",
+}
+
+PLACEHOLDER_HOSTS = {"cdn.morrowpet.com", "example.com", "cdn.example.com", "localhost"}
 
 ROOT = Path(__file__).resolve().parent.parent
 CSV_PATH = ROOT / "04_export" / "shopify_products_import.csv"
@@ -1222,7 +1234,110 @@ def print_domain(domain: Domain) -> None:
     print()
 
 
+def check_storefront_readiness(
+    domain: Domain,
+    groups: list[dict],
+    check_live_urls: bool = False,
+) -> dict[str, object]:
+    tax_errors: list[str] = []
+    vimg_errors: list[str] = []
+    ux_errors: list[str] = []
+    live_errors: list[str] = []
+    variant_rows_checked = 0
+    live_urls_checked = 0
+
+    for group in groups:
+        handle = group["handle"]
+        rows = [row for _, row in group["rows"]]
+        primary = rows[0]
+        cat = (primary.get("Product Category") or "").strip()
+        if cat not in OFFICIAL_PET_TAXONOMY:
+            tax_errors.append(f"{handle}: unverified Product Category '{cat}'")
+
+        body = primary.get("Body (HTML)") or ""
+        if "<details" not in body.lower():
+            ux_errors.append(f"{handle}: missing <details> collapsible sections for mobile UX")
+        bullet_heads = re.findall(r"<li>\s*<strong>(.*?)</strong>", body, re.I | re.S)
+        for bh in bullet_heads:
+            plain = html.unescape(re.sub(r"<[^>]+>", "", bh)).strip()
+            if len(plain) > 60:
+                ux_errors.append(f"{handle}: possible keyword-stuffed bullet heading ({len(plain)} chars): {plain}")
+
+        product_img_urls = {
+            (r.get("Image Src") or "").strip()
+            for r in rows
+            if (r.get("Image Src") or "").strip()
+        }
+        for idx, r in enumerate(rows):
+            if (r.get("Variant SKU") or "").strip():
+                variant_rows_checked += 1
+                vimg = (r.get("Variant Image") or "").strip()
+                if not vimg:
+                    vimg_errors.append(f"{handle} row {idx}: missing Variant Image")
+                elif vimg not in product_img_urls:
+                    vimg_errors.append(f"{handle} row {idx}: Variant Image not in product Image Src set")
+
+        if check_live_urls:
+            for u in sorted(product_img_urls):
+                parsed = urllib.parse.urlparse(u)
+                if parsed.scheme != "https" or (parsed.hostname or "").lower() in PLACEHOLDER_HOSTS:
+                    live_errors.append(f"{handle}: non-live/placeholder Image Src {u}")
+                    continue
+                try:
+                    req = urllib.request.Request(
+                        u, headers={"Range": "bytes=0-15", "User-Agent": "Mozilla/5.0"}
+                    )
+                    with urllib.request.urlopen(req, timeout=20) as resp:
+                        sig = resp.read(8)
+                        if resp.status not in (200, 206) or sig != b"\x89PNG\r\n\x1a\n":
+                            live_errors.append(f"{handle}: bad HTTP/PNG response ({resp.status}) for {u}")
+                        else:
+                            live_urls_checked += 1
+                except Exception as exc:
+                    live_errors.append(f"{handle}: HTTP fetch failed for {u}: {exc}")
+
+    domain.add(
+        "D6.TAXONOMY",
+        not tax_errors,
+        f"verified_categories={len(groups) - len(tax_errors)}/{len(groups)} errors={len(tax_errors)}",
+        tax_errors,
+    )
+    domain.add(
+        "D6.VARIANT_IMAGE",
+        not vimg_errors and variant_rows_checked > 0,
+        f"variants_with_image={variant_rows_checked - len(vimg_errors)}/{variant_rows_checked} errors={len(vimg_errors)}",
+        vimg_errors,
+    )
+    domain.add(
+        "D6.MOBILE_DTC_UX",
+        not ux_errors,
+        f"products={len(groups)} collapsible_and_anti_stuffing_errors={len(ux_errors)}",
+        ux_errors,
+    )
+    if check_live_urls:
+        domain.add(
+            "D6.LIVE_CDN_URLS",
+            not live_errors and live_urls_checked > 0,
+            f"live_png_ok={live_urls_checked} errors={len(live_errors)}",
+            live_errors,
+        )
+    return {
+        "taxonomy_errors": len(tax_errors),
+        "variant_image_errors": len(vimg_errors),
+        "ux_errors": len(ux_errors),
+        "live_urls_checked": live_urls_checked,
+        "live_url_errors": len(live_errors),
+    }
+
+
 def main() -> int:
+    parser = argparse.ArgumentParser(description="Independent QA verifier for Shopify export.")
+    parser.add_argument(
+        "--check-live-urls",
+        action="store_true",
+        help="Verify every Image Src is a live public HTTPS URL returning HTTP 200/206 PNG.",
+    )
+    cli_args = parser.parse_args()
     configure_stdio()
     if len(CANONICAL_HEADERS) != 39:
         print("internal error: canonical header list is not 39 columns")
@@ -1330,7 +1445,17 @@ def main() -> int:
     smoke_info = check_image_base_url(domain5)
     print_domain(domain5)
 
-    domains = [domain1, domain2, domain3, domain4, domain5]
+    domain6 = Domain(6, "Shopify storefront readiness, taxonomy, Variant Image, and DTC UX")
+    if not groups:
+        domain6.add("D6.TAXONOMY", False, "skipped")
+        storefront_info = {}
+    else:
+        storefront_info = check_storefront_readiness(
+            domain6, groups, check_live_urls=cli_args.check_live_urls
+        )
+    print_domain(domain6)
+
+    domains = [domain1, domain2, domain3, domain4, domain5, domain6]
     verdict = "PASS" if all(domain.ok for domain in domains) else "FAIL"
     products = []
     if groups:
