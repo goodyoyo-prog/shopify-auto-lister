@@ -118,11 +118,11 @@
           "filename": "04_painpoint_comparison.png",
           "relative_path": "03_images/quiet-stainless-cat-water-fountain/04_painpoint_comparison.png",
           "status": "generated",
-          "prompt": "1:1 square high-resolution photorealistic split-screen comparison photograph. Composition: A crisp vertical 50/50 side-by-side split-screen comparison photo divided down the exact center by a thin clean white vertical line. Left side (problem state, cool dim muted lighting): An old cheap cloudy plastic cat water fountain with a clunky green plastic flower spout, dull scratched plastic seams, slight mineral film buildup, and messy water splashes on a dim cluttered floor. Right side (clean upgrade state, bright airy sunlit lighting): A pristine minimalist cylindrical brushed 304 stainless steel cat water fountain with a sleek seamless stainless steel domed spout and sparkling crystal-clear gentle water flow sitting neatly on a spotless light oak floor. Purely visual photographic contrast. ZERO text, ZERO words, ZERO letters, ZERO labels, ZERO icons, ZERO checkmarks or X marks, ZERO watermarks, ZERO logos.",
+          "prompt": "Vertical split comparison: stained plastic flower fountain versus cylindrical brushed stainless fountain with smooth hemispherical dome spout.",
           "aspect_ratio": "1:1",
-          "width": 1024,
-          "height": 1024,
-          "file_size_bytes": 1307463
+          "width": 1254,
+          "height": 1254,
+          "file_size_bytes": 2167556
         },
         {
           "position": 5,
@@ -148,11 +148,11 @@
           "filename": "01_hero_white_bg.png",
           "relative_path": "03_images/offline-timer-automatic-cat-feeder/01_hero_white_bg.png",
           "status": "generated",
-          "prompt": "1:1 square high-resolution photorealistic e-commerce studio product photograph. Subject: A sleek compact modern upright 4-liter offline automatic dry cat food feeder with a smooth matte warm-white minimalist cylindrical-rounded housing, a dark-smoked translucent twist-lock freshness lid on top, a recessed minimalist backlit digital LCD clock screen showing clean simple digits 07:30 above four small smooth tactile matte buttons on the front (NO Wi-Fi icons, NO brand text), and an angled stainless dispensing chute feeding into a removable wide brushed 304 stainless steel bowl nestled in a matte warm-white base tray in front. Composition & Lighting: 3/4 front hero angle centered with clean breathing margin on a pure solid #FFFFFF seamless studio white background. Crisp commercial e-commerce softbox lighting highlighting the matte warm-white finish and brushed stainless steel bowl, with a subtle natural contact shadow underneath. Photorealistic commercial product photography. ZERO brand names, ZERO logos, ZERO watermarks, ZERO marketing text overlays.",
+          "prompt": "Pure white hero of warm-white feeder with smoked translucent hopper, LCD 07:30, exactly four round buttons in one row, rectangular stainless bowl.",
           "aspect_ratio": "1:1",
-          "width": 1024,
-          "height": 1024,
-          "file_size_bytes": 633734
+          "width": 1254,
+          "height": 1254,
+          "file_size_bytes": 1525584
         },
         {
           "position": 2,
@@ -184,11 +184,11 @@
           "filename": "04_painpoint_comparison.png",
           "relative_path": "03_images/offline-timer-automatic-cat-feeder/04_painpoint_comparison.png",
           "status": "generated",
-          "prompt": "1:1 square high-resolution photorealistic split-screen comparison photograph. Composition: A crisp vertical 50/50 side-by-side split-screen comparison photo divided down the exact center by a thin clean white vertical line. Left side (problem state, cool dim muted lighting): A messy overflowing scratched plastic cat bowl surrounded by scattered stale kibble crumbs on a dull floor next to a tangled mess of chewed thin white power cords and a dim red indicator light on an old black Wi-Fi router box in soft background blur. Right side (clean upgrade state, bright airy sunlit morning lighting): A sleek compact matte warm-white 4-liter offline automatic cat feeder with dark-smoked top lid and 07:30 LCD keypad neatly positioned on a spotless warm oak floor with a tidy measured portion of dry kibble inside its gleaming brushed 304 stainless steel feeding bowl and a neat light-gray braided cord tucked behind it. Purely visual photographic contrast. ZERO text, ZERO words, ZERO letters, ZERO labels, ZERO icons, ZERO checkmarks or X marks, ZERO watermarks, ZERO logos.",
+          "prompt": "Vertical split comparison: cluttered cord/router/plastic bowl versus exact warm-white feeder with smoked hopper, 07:30 LCD, four buttons in one row, rectangular steel bowl.",
           "aspect_ratio": "1:1",
           "width": 1254,
           "height": 1254,
-          "file_size_bytes": 2214327
+          "file_size_bytes": 2299588
         },
         {
           "position": 5,
@@ -280,11 +280,11 @@
           "filename": "01_hero_white_bg.png",
           "relative_path": "03_images/stainless-steel-slow-feeder-bowl-set/01_hero_white_bg.png",
           "status": "generated",
-          "prompt": "1:1 square high-resolution photorealistic e-commerce studio product photograph. Subject: A matching 2-bowl progressive-pace slow feeder pet bowl set crafted from heavy-gauge brushed 304 stainless steel placed neatly side-by-side in a 3/4 high-angle studio hero view: the left bowl features wide-radius smooth softly rolling concentric wave ridges stamped from single-piece stainless steel, and the right bowl features slightly deeper smooth continuous open-swirl concentric metal ridges (original simple rounded metal geometry, zero plastic parts or jagged shapes). Both spotless empty bowls sit snugly on sleek matte dark-charcoal full-perimeter non-slip silicone base rings visible along the bottom outer edge. Composition & Lighting: Centered with balanced white margin on a pure solid #FFFFFF seamless studio white background. Crisp commercial e-commerce softbox lighting highlighting the non-porous satin brushed 304 stainless steel sheen, smooth rounded ridges, and matte charcoal silicone grip base, with soft natural ground shadows. Photorealistic commercial product photography. ZERO text, ZERO logos, ZERO watermarks, ZERO labels, ZERO props.",
+          "prompt": "Two separate round brushed 304 stainless steel bowls; left 3 smooth parallel S-wave ridges, right one open spiral ridge, dark charcoal silicone base rings, pure white studio hero.",
           "aspect_ratio": "1:1",
           "width": 1254,
           "height": 1254,
-          "file_size_bytes": 1643061
+          "file_size_bytes": 1487608
         },
         {
           "position": 2,
@@ -304,11 +304,11 @@
           "filename": "03_detail_closeup.png",
           "relative_path": "03_images/stainless-steel-slow-feeder-bowl-set/03_detail_closeup.png",
           "status": "generated",
-          "prompt": "1:1 square high-resolution photorealistic macro commercial detail photograph. Subject: Dramatic studio macro close-up showcasing the dual craftsmanship features of a brushed 304 stainless steel slow feeder bowl: one bowl in sharp foreground angle displaying its silky smooth, wide-radius rounded stamped concentric stainless steel ridges with fine non-porous satin brushed grain and zero hard-to-clean crevices, paired with the edge of the second bowl slightly tilted beside it to reveal its precision removable full-perimeter matte dark-charcoal food-grade silicone non-slip base ring gripping the bottom rim. Lighting & Composition: Clean directional studio lighting with soft specular highlights along the brushed 304 steel curves and matte silicone texture, shallow depth of field, bright clean neutral studio backdrop. Photorealistic macro product photography. ZERO text, ZERO arrows, ZERO labels, ZERO logos, ZERO watermarks.",
+          "prompt": "Macro close-up of open spiral bowl beside upside-down matching bowl showing full-perimeter dark charcoal silicone ring.",
           "aspect_ratio": "1:1",
           "width": 1254,
           "height": 1254,
-          "file_size_bytes": 2352281
+          "file_size_bytes": 2214346
         },
         {
           "position": 4,
@@ -316,11 +316,11 @@
           "filename": "04_painpoint_comparison.png",
           "relative_path": "03_images/stainless-steel-slow-feeder-bowl-set/04_painpoint_comparison.png",
           "status": "generated",
-          "prompt": "1:1 square high-resolution photorealistic split-screen comparison photograph. Composition: A crisp vertical 50/50 side-by-side split-screen comparison photo divided down the exact center by a thin clean white vertical line. Left side (problem state, cool dim muted lighting): An old heavily chewed, deeply scratched bright-blue cheap hard plastic labyrinth dog bowl with narrow jagged plastic crevices trapping greasy kibble dust and scattered kibble spilled across a dull scuffed floor. Right side (clean upgrade state, bright airy sunlit lighting): The pristine brushed 304 stainless steel 2-bowl slow feeder set with smooth wide-radius rounded concentric metal ridges and matte dark-charcoal silicone non-slip base rings resting spotlessly on a sunlit warm oak floor. Purely visual photographic contrast. ZERO text, ZERO words, ZERO letters, ZERO labels, ZERO icons, ZERO checkmarks or X marks, ZERO watermarks, ZERO logos.",
+          "prompt": "Vertical split comparison: scratched blue plastic maze bowl versus two separate stainless slow feeder bowls with S-wave and spiral ridges.",
           "aspect_ratio": "1:1",
           "width": 1254,
           "height": 1254,
-          "file_size_bytes": 2501325
+          "file_size_bytes": 2159514
         },
         {
           "position": 5,
@@ -328,11 +328,11 @@
           "filename": "05_whats_included_care.png",
           "relative_path": "03_images/stainless-steel-slow-feeder-bowl-set/05_whats_included_care.png",
           "status": "generated",
-          "prompt": "1:1 square high-resolution photorealistic studio flat-lay kit photograph. Subject: Neat studio 3/4 overhead knolling flat-lay showing a complete stainless steel slow feeder mealtime set cleanly arranged: (1) the brushed 304 stainless steel Gentle Wave slow-feeder bowl, (2) the brushed 304 stainless steel Open Swirl slow-feeder bowl, (3) one removable matte dark-charcoal full-perimeter food-grade silicone non-slip base ring placed neatly beside the second bowl to highlight easy dishwasher removal, and (4) the matching rectangular matte dark-charcoal raised-edge silicone feeding spill mat laid flat neatly alongside them. Background & Lighting: Bright clean off-white/light-warm-gray seamless studio surface, crisp even overhead commercial softbox lighting with subtle soft contact shadows, neat balanced spacing. Photorealistic studio product photography. ZERO text, ZERO logos, ZERO watermarks, ZERO labels.",
+          "prompt": "Overhead flat lay: two separate stainless bowls, two separate dark charcoal silicone rings, one rectangular raised-edge spill mat.",
           "aspect_ratio": "1:1",
           "width": 1254,
           "height": 1254,
-          "file_size_bytes": 2140621
+          "file_size_bytes": 2099682
         }
       ]
     }
