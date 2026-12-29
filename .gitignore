@@ -1,5 +1,7 @@
 04_export/shopify_files_upload/
+04_export/upload_result.json
 __pycache__/
 *.pyc
 .env
 .env.*
+!.env.local.example
