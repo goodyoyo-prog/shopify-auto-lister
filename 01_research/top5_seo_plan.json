@@ -1,0 +1,452 @@
+{
+  "generated_at": "2026-12-29",
+  "market": {
+    "country": "US",
+    "language": "en-US",
+    "currency": "USD",
+    "price_range_usd": [25, 80]
+  },
+  "store_positioning": {
+    "brand_concept": "MorrowPet",
+    "store_niche": "Modern Hygiene-First Everyday Pet Care (304 Stainless Steel & Stress-Free Essentials for Cats and Dogs)",
+    "selection_rationale": "Converging on the 5-SKU pet care cluster (Candidates #3, #4, #5, #6, and #7) dramatically outperforms a scattered general catalog for an independent US Shopify DTC store. First, modern Google organic SEO and AI search reward deep topical authority: all five SKUs reinforce one cohesive semantic ecosystem around non-porous 304 stainless steel hygiene, quiet/offline reliability, and ergonomic daily care, allowing blog guides and collection pages to interlink tightly and rank for hundreds of problem-aware long-tail queries. Second, all five carry Low IP/patent and regulatory risk when built with generic, original hardware geometries and clean lifestyle copy—avoiding the active design-patent and leak-liability risks of bidet attachments (#1) and gooseneck kettles (#9), the spring-guided wheel patents and blade-damage backlash of electric sharpeners (#11), the FDA/FTC medical-claim minefields of acupressure mats (#8) and sleep sound machines (#12), and the commoditized Amazon white-label margin traps of cordless spin scrubbers (#2) and standalone coffee scales (#10). Third, this 5-SKU catalog unlocks high DTC unit economics through natural cross-selling (litter pan + fountain + feeder; harness + slow-feeder bowl set) and built-in repeat LTV (replacement fountain filters and feeder desiccant packs), while upgrading Candidate #7 from a $12 plastic commodity into a differentiated $34.99 non-porous 304 stainless steel 2-bowl set."
+  },
+  "filtered_out": [
+    {
+      "candidate_number": 1,
+      "product_name": "Non-Electric Dual-Nozzle Bidet Attachment",
+      "primary_rejection_reason": "ip_patent_risk",
+      "details": "Active design patents and trade-dress disputes target slim mechanical control plates and dual-nozzle mechanisms, while T-valve water leaks have triggered real property-damage class-action investigations in the US market. Combined with strong incumbents (Luxe at ~29% click share and Tushy owning the DTC lifestyle niche), liability exposure and brand defense make it riskier than pet care."
+    },
+    {
+      "candidate_number": 2,
+      "product_name": "Cordless Electric Spin Scrubber",
+      "primary_rejection_reason": "weak_seo_margin",
+      "details": "Hyper-commoditized Amazon white-label gadget crowded with $25-$36 coupon-stacked listings and heavy editorial dominance (Wirecutter, Forbes Vetted) on Google SERPs. Suffers from severe price-comparison bounce rates on Shopify, dead-end one-time LTV, high electronics return risk (motor stalling under pressure, battery fade, charging-port water seepage), and zero topical synergy with the store."
+    },
+    {
+      "candidate_number": 8,
+      "product_name": "Acupressure Mat and Pillow Set",
+      "primary_rejection_reason": "medical_claim_risk",
+      "details": "Core buyer search queries revolve around back pain, sciatica, and neck pain relief, creating heavy FDA unapproved medical device and FTC Health Products Compliance substantiation risk—even when claims appear only in customer reviews or testimonials. Demand is also heavily skewed toward December gifting with modest year-round baseline traffic and no store cohesion."
+    },
+    {
+      "candidate_number": 9,
+      "product_name": "Temperature-Preset Gooseneck Kettle",
+      "primary_rejection_reason": "ip_patent_risk",
+      "details": "Category aesthetic leader Fellow aggressively protects its minimalist pour-over silhouette and temperature-control system with active US design patents (e.g., D796,888) and utility patents, while Cosori anchors the ~$70 value tier on Amazon. High-wattage kitchen appliance safety certification/warranty overhead and lack of niche cohesion further reduce DTC ROI."
+    },
+    {
+      "candidate_number": 10,
+      "product_name": "0.1 g Coffee Scale with Timer",
+      "primary_rejection_reason": "weak_seo_margin",
+      "details": "Lacks verified standalone US mass search volume and functions primarily as a companion SKU to the rejected gooseneck kettle. Dominated by specialty brands (Timemore, Hario, Acaia) with recurring water-ingress and touch-sensor drift return complaints on budget scales, offering weak standalone organic acquisition."
+    },
+    {
+      "candidate_number": 11,
+      "product_name": "3-Stage Electric Knife Sharpener",
+      "primary_rejection_reason": "ip_patent_risk",
+      "details": "Incumbents such as Chef'sChoice (EdgeCraft) hold patents around multi-stage spring-guided abrasive wheel assemblies alongside established brand competitors (Smith's, Work Sharp). Strong online community backlash over fixed-slot electric sharpeners scratching finishes or chipping harder Japanese blades drives elevated return and review risk, with no topical fit."
+    },
+    {
+      "candidate_number": 12,
+      "product_name": "Compact Sleep Sound Machine",
+      "primary_rejection_reason": "medical_claim_risk",
+      "details": "Carries tight FTC/FDA compliance boundaries around insomnia, anxiety, and tinnitus claims plus pediatric hearing-safety scrutiny (AAP decibel limits above 85 dB). Monthly US keyword demand was unverified in Stage 1A, established brands (LectroFan's non-looping synthesis, Hatch, Yogasleep) defend the SERPs, and the SKU does not fit the pet niche."
+    }
+  ],
+  "top5": [
+    {
+      "rank": 1,
+      "source_candidate_number": 3,
+      "handle": "stainless-steel-high-side-cat-litter-box",
+      "product_name": "High-Side 304 Stainless Steel Cat Litter Box",
+      "chinese_label": "高边304不锈钢猫砂盆",
+      "category": "Pet Supplies > Cat Supplies > Litter Boxes",
+      "shopify_product_type": "Cat Litter Box",
+      "target_price_usd": 49.99,
+      "compare_at_price_usd": 64.99,
+      "variants_plan": [
+        {
+          "option_summary": "Medium (20 x 14 x 6 in) / Brushed Steel Pan + Clip-On High Shield",
+          "price_usd": 44.99,
+          "compare_at_price_usd": 59.99
+        },
+        {
+          "option_summary": "Extra Large (24 x 16 x 6 in) / Brushed Steel Pan + Clip-On High Shield",
+          "price_usd": 49.99,
+          "compare_at_price_usd": 64.99
+        },
+        {
+          "option_summary": "Extra Large Care Bundle / Pan + High Shield + Steel Scoop + Catch Mat",
+          "price_usd": 62.99,
+          "compare_at_price_usd": 79.99
+        }
+      ],
+      "primary_keyword": "stainless steel cat litter box",
+      "long_tail_keywords": [
+        "high sided stainless steel cat litter box",
+        "extra large stainless steel litter box for big cats",
+        "stainless steel litter box for high peeing cats",
+        "odor resistant metal cat litter pan",
+        "deep stainless steel cat litter box with scoop",
+        "non stick stainless steel litter box multi cat",
+        "easy to clean metal cat litter tray",
+        "heavy duty 304 stainless steel cat litter pan"
+      ],
+      "search_intent": {
+        "intent_type": "Commercial / Transactional",
+        "buyer_mindset": "Frustrated cat owners throwing away scratched, foul-smelling plastic litter boxes—or dealing with large cats that kick litter and spray over low walls—actively searching Google for a durable, non-porous metal upgrade that lasts for years.",
+        "seo_opportunity_note": "Surging US demand (90,500 monthly searches in Nov 2026, +22% seasonal YoY) paired with the lowest marketplace review moat in the candidate set (~1,475 average reviews, no dominant national brand). A Shopify store can quickly rank for modifier queries around high sides, big cats, urine splash guards, and stainless vs. plastic comparison guides."
+      },
+      "competitor_weaknesses": [
+        "Budget metal pans have sharp unfinished rims or thin gauge steel that flexes, rattles, and dents easily during scooping.",
+        "Many high-sided boxes with a low front cutout still let high-peeing cats leak urine through the seam where the plastic shield meets the metal rim.",
+        "Amazon listings rarely include a rigid metal scoop or honest care instructions, causing wet litter clumps to stick when owners pour too thin a litter layer."
+      ],
+      "differentiation_usp": [
+        "Single-piece stamped food-grade 304 stainless steel pan with rolled, paw-safe edges and zero bottom seams to trap urine or lingering odor.",
+        "Overlapping inner-lip high-wall splash shield (12 in total rear/side height) engineered to channel moisture back inside the pan rather than leaking through rim gaps.",
+        "Pairs with a heavy-gauge stainless steel litter scoop and step-by-step 3-inch litter depth maintenance guide for effortless 5-minute hose-down cleaning."
+      ],
+      "ip_compliance_check": {
+        "risk_level": "Low",
+        "notes": "An open rectangular 304 stainless steel tray with rolled edges and a generic clip-on splash guard uses standard utilitarian geometry with no single-brand monopoly or patent wall. Non-electronic hardware eliminates UL/FCC compliance and electronics return risk; copy focuses strictly on material hygiene and odor resistance rather than antimicrobial or medical claims.",
+        "forbidden_terms_to_avoid": [
+          "Litter-Robot",
+          "Litter Genie",
+          "Arm & Hammer",
+          "PTLOM",
+          "Yangbaga",
+          "Frisco",
+          "LucyBalu",
+          "antimicrobial",
+          "antibacterial",
+          "sterilizes",
+          "eliminates bacteria",
+          "100% odor free forever",
+          "prevents feline illness"
+        ]
+      },
+      "visual_selling_points": [
+        "Side-by-side macro comparison showing scratched, yellowed plastic traps residue versus smooth, non-porous brushed 304 stainless steel.",
+        "Cross-section callout of the overlapping inner splash-guard lip demonstrating how urine and kicked litter stay inside the pan.",
+        "Scale lifestyle shot with a large 16 lb domestic cat standing comfortably inside the 24 x 16 in XL pan in a modern apartment bathroom.",
+        "5-second rinse-and-wipe demonstration graphic showing smooth rounded corners and rolled rim safety."
+      ]
+    },
+    {
+      "rank": 2,
+      "source_candidate_number": 4,
+      "handle": "quiet-stainless-cat-water-fountain",
+      "product_name": "Whisper-Quiet 304 Stainless Steel Cat Water Fountain",
+      "chinese_label": "静音304不锈钢猫咪饮水机",
+      "category": "Pet Supplies > Cat Supplies > Feeders & Waterers",
+      "shopify_product_type": "Cat Water Fountain",
+      "target_price_usd": 54.99,
+      "compare_at_price_usd": 69.99,
+      "variants_plan": [
+        {
+          "option_summary": "2.5 L Standard (Single Cat) / 304 Stainless + 2 Starter Filters",
+          "price_usd": 54.99,
+          "compare_at_price_usd": 69.99
+        },
+        {
+          "option_summary": "3.2 L Multi-Pet / 304 Stainless + 2 Starter Filters",
+          "price_usd": 62.99,
+          "compare_at_price_usd": 78.99
+        },
+        {
+          "option_summary": "2.5 L Annual Care Bundle / Fountain + 6 Carbon Filters + Micro Brush Kit",
+          "price_usd": 72.99,
+          "compare_at_price_usd": 89.99
+        }
+      ],
+      "primary_keyword": "stainless steel cat water fountain",
+      "long_tail_keywords": [
+        "quiet stainless steel cat water fountain",
+        "dishwasher safe stainless steel cat fountain",
+        "easy to clean metal cat water fountain",
+        "ultra quiet cat water fountain for bedroom",
+        "304 stainless steel pet water fountain with filters",
+        "cat water fountain with minimal plastic parts",
+        "large stainless steel water fountain for multiple cats",
+        "low noise circulating cat drinking fountain"
+      ],
+      "search_intent": {
+        "intent_type": "Commercial / Transactional",
+        "buyer_mindset": "Cat owners whose pets ignore stagnant bowls—or who are fed up with slimy plastic flower fountains and buzzing pumps—searching for a hygienic, whisper-quiet stainless steel fountain that is genuinely fast to take apart and wash.",
+        "seo_opportunity_note": "Fastest-growing US search trajectory in the pet cluster (+124% YoY to 33,100 monthly searches in Nov 2026). While big marketplace sellers dominate generic plastic fountains, long-tail queries around dishwasher safety, easy-clean minimal crevices, and quiet bedroom operation remain wide open for educational DTC landing pages."
+      },
+      "competitor_weaknesses": [
+        "Plastic lids, tight spout tubes, and hidden silicone gaskets trap saliva and grow pink slime even when the outer bowl is metal.",
+        "Cordless battery/induction pumps often suffer from corroded charging contacts, weaker water flow, and dead lithium batteries within 12-18 months.",
+        "Pumps become loud and hum across the room once pet hair wraps around the impeller, yet competitors provide no cleaning brushes and sell overpriced proprietary filters."
+      ],
+      "differentiation_usp": [
+        "Full 304 stainless steel drinking tray and basin—top-rack dishwasher safe with wide, open water channels and minimal seam crevices to simplify weekly washing.",
+        "Reliable corded 5V USB low-voltage whisper pump (<25 dB) with tool-free snap-open housing for 60-second impeller rinsing—no battery degradation or finicky wireless dock contacts.",
+        "Ships with a dedicated micro-straw brush kit, pre-filter foam sponges, and affordable multi-pack activated carbon filters for predictable repeat convenience."
+      ],
+      "ip_compliance_check": {
+        "risk_level": "Low",
+        "notes": "Uses a clean, original cylindrical 304 stainless steel basin and gentle domed-stream spout that avoids competitor trademarked flower spouts, wireless dock patents, or smart-app ecosystems. Copy stays strictly on encouraging daily hydration and easy cleaning without any veterinary disease-prevention claims.",
+        "forbidden_terms_to_avoid": [
+          "Veken",
+          "PETLIBRO",
+          "Dockstream",
+          "Catit",
+          "Uahpet",
+          "HomeRunPet",
+          "prevents kidney disease",
+          "prevents UTI",
+          "prevents urinary tract infection",
+          "cures dehydration",
+          "eliminates feline acne",
+          "kills 99.9% of bacteria",
+          "vet approved"
+        ]
+      },
+      "visual_selling_points": [
+        "Exploded 4-part layout showing how few components exist and how the metal tray and basin go straight into the dishwasher.",
+        "Close-up decibel-meter graphic comparing the <25 dB whisper pump to a quiet library or bedroom nightstand.",
+        "Step-by-step 3-frame cleaning graphic demonstrating the snap-open impeller and included micro-brush kit.",
+        "Lifestyle shot of a cat drinking comfortably from the gentle bubbling stainless steel stream without whisker fatigue."
+      ]
+    },
+    {
+      "rank": 3,
+      "source_candidate_number": 5,
+      "handle": "offline-timer-automatic-cat-feeder",
+      "product_name": "Offline Programmable Timer Automatic Cat Feeder",
+      "chinese_label": "免App离线定时自动猫粮喂食器",
+      "category": "Pet Supplies > Cat Supplies > Feeders & Waterers",
+      "shopify_product_type": "Automatic Cat Feeder",
+      "target_price_usd": 64.99,
+      "compare_at_price_usd": 79.99,
+      "variants_plan": [
+        {
+          "option_summary": "4 L Single-Bowl / Matte Warm White + 304 Stainless Bowl",
+          "price_usd": 64.99,
+          "compare_at_price_usd": 79.99
+        },
+        {
+          "option_summary": "4 L Single-Bowl / Matte Charcoal + 304 Stainless Bowl",
+          "price_usd": 64.99,
+          "compare_at_price_usd": 79.99
+        },
+        {
+          "option_summary": "4 L Travel-Ready Bundle / Feeder + 6 Desiccant Packs + Spare Steel Bowl",
+          "price_usd": 76.99,
+          "compare_at_price_usd": 94.99
+        }
+      ],
+      "primary_keyword": "automatic cat feeder no wifi",
+      "long_tail_keywords": [
+        "programmable automatic cat feeder without app",
+        "timer automatic cat feeder with battery backup",
+        "anti jam automatic dry cat food dispenser",
+        "offline automatic cat feeder with stainless steel bowl",
+        "automatic cat feeder for weekend trips",
+        "portion control timed cat food dispenser",
+        "quiet scheduled cat feeder with memory backup",
+        "simple button automatic cat feeder no account"
+      ],
+      "search_intent": {
+        "intent_type": "Commercial / Transactional",
+        "buyer_mindset": "Busy cat owners tired of 5 a.m. wake-up meowing or planning weekend trips who specifically distrust buggy Wi-Fi apps, 2.4 GHz router drops, and cloud server outages, wanting a set-and-forget local timer with reliable battery backup.",
+        "seo_opportunity_note": "Strong sustained US demand (60,500 monthly searches in Nov 2026, +22% YoY across consecutive seasons). Major incumbents push complex Wi-Fi/camera apps, leaving high-converting offline/no-app/battery-memory long-tail keywords far less contested and ideal for a small DTC store with lean customer support."
+      },
+      "competitor_weaknesses": [
+        "Smart Wi-Fi feeders disconnect after router reboots or firmware updates, require mandatory cloud accounts, and drain backup batteries rapidly while pinging Wi-Fi.",
+        "Cheap non-smart feeders often lose their internal clock and meal schedule when wall power flickers, failing to dispense during blackouts.",
+        "Rigid plastic dispensing paddles jam easily on odd-shaped dry kibble, while unsealed chutes let moisture soften food and attract household ants into the motor base."
+      ],
+      "differentiation_usp": [
+        "100% offline local-clock LCD keypad (1-6 daily meals, 1-20 adjustable portions) with non-volatile schedule memory so power outages never wipe your cat's routine.",
+        "Dual-power reliability (braided chew-resistant USB-C power cord + 3x D-cell battery backup lasting weeks offline) plus an auto-reversing soft-silicone anti-jam rotor for 2-12 mm dry kibble.",
+        "Twist-lock freshness lid with built-in desiccant chamber, removable food-grade 304 stainless steel bowl, and an elevated wide-clearance base that makes floor-level pest barriers easy."
+      ],
+      "ip_compliance_check": {
+        "risk_level": "Low",
+        "notes": "Standard upright hopper with an offline LCD button interface, gravity chute, and removable stainless steel dish avoids patented Wi-Fi cloud camera ecosystems and brand-specific locking mechanisms. Copy highlights consistent meal scheduling and portion pacing without medical weight-loss or diabetic treatment claims.",
+        "forbidden_terms_to_avoid": [
+          "PETLIBRO",
+          "Granary",
+          "PetSafe",
+          "Voluas",
+          "oneisall",
+          "Cat Mate",
+          "Amazon Basics",
+          "treats obesity",
+          "cures feline diabetes",
+          "medical weight loss",
+          "vet prescribed",
+          "100% jam proof guaranteed"
+        ]
+      },
+      "visual_selling_points": [
+        "Clear close-up of the intuitive 4-button backlit LCD control panel paired with a bold 'No Wi-Fi. No App. No Cloud Outages.' callout.",
+        "Cutaway diagram highlighting the twist-lock desiccant lid, soft-silicone reverse-spin anti-jam rotor, and braided chew-resistant cord.",
+        "Dual-power reliability graphic showing seamless automatic switchover from USB-C wall power to 3x D-cell backup with saved schedule memory.",
+        "Lifestyle kitchen/living-room shot demonstrating the compact footprint and removable 304 stainless steel dish."
+      ]
+    },
+    {
+      "rank": 4,
+      "source_candidate_number": 6,
+      "handle": "chafe-free-front-clip-dog-harness",
+      "product_name": "Chafe-Free Front-Clip No-Pull Dog Harness",
+      "chinese_label": "防磨腋下前胸扣防拉扯狗狗胸背带",
+      "category": "Pet Supplies > Dog Supplies > Harnesses",
+      "shopify_product_type": "Dog Harness",
+      "target_price_usd": 36.99,
+      "compare_at_price_usd": 49.99,
+      "variants_plan": [
+        {
+          "option_summary": "Small-Medium (Chest 17-27 in) / Slate, Sage, or Sand",
+          "price_usd": 36.99,
+          "compare_at_price_usd": 49.99
+        },
+        {
+          "option_summary": "Large-XL (Chest 27-39 in) / Slate, Sage, or Sand",
+          "price_usd": 39.99,
+          "compare_at_price_usd": 52.99
+        },
+        {
+          "option_summary": "Walk Training Kit / Harness + 5 ft Dual-Clip Padded Training Leash",
+          "price_usd": 49.99,
+          "compare_at_price_usd": 64.99
+        }
+      ],
+      "primary_keyword": "front clip no pull dog harness",
+      "long_tail_keywords": [
+        "no pull dog harness that does not chafe armpits",
+        "front clip dog harness for deep chested dogs",
+        "padded y front no pull dog harness",
+        "unbuckling neck dog harness for head shy dogs",
+        "escape resistant adjustable dog walking harness",
+        "reflective dual clip no pull dog harness",
+        "breathable mesh front clip harness for strong pullers",
+        "everyday no choke dog harness with handle"
+      ],
+      "search_intent": {
+        "intent_type": "Commercial / Transactional",
+        "buyer_mindset": "Dog owners tired of shoulder-straining pulls, neck-collar coughing, or raw armpit rubbing from poorly fitted harnesses, searching specifically for a comfortable, stay-put front-clip fit matched to their dog's chest shape.",
+        "seo_opportunity_note": "Massive evergreen US search base (~1.89M annual searches, steady year-round with a spring peak). Shoppers treat harnesses as a fit-and-comfort problem rather than a single-brand search, creating rich long-tail SEO wins around armpit clearance, deep-chested sizing, and head-shy neck buckles."
+      },
+      "competitor_weaknesses": [
+        "Narrow straps sit directly in the dog's armpits and saw back and forth when the front ring takes tension, causing redness and fur loss on short-haired dogs.",
+        "Over-the-head designs frighten rescue or head-shy dogs, while 2-point adjusters fail to fit deep-chested or narrow-necked breeds cleanly.",
+        "Budget webbing slips through cheap plastic tri-glides during walks, forcing owners to constantly re-tighten loose straps."
+      ],
+      "differentiation_usp": [
+        "Ergonomic Y-front padded chest plate with extended belly strap positioned safely behind the armpits to allow natural shoulder stride and minimize friction.",
+        "4-point independent neck and girth adjustment with locking slide adjusters plus a quick-release neck buckle so head-shy dogs never need the harness pulled over their ears.",
+        "Reinforced welded alloy front and rear D-rings, 360-degree reflective stitching, and a soft-grip top traffic handle—framed transparently as a comfortable walking-management tool paired with loose-leash training."
+      ],
+      "ip_compliance_check": {
+        "risk_level": "Low",
+        "notes": "Original 4-point padded Y-front harness geometry with standard front/back D-rings and side buckles strictly avoids patented tightening martingale back-loops and competitor trademarked strap names. Copy positions the harness accurately as a comfort-fit walking management tool without promising instant behavioral cures or veterinary orthopedic claims.",
+        "forbidden_terms_to_avoid": [
+          "2 Hounds",
+          "Freedom No-Pull",
+          "BLUE-9",
+          "Balance Harness",
+          "Easy Walk",
+          "Ruffwear",
+          "Julius-K9",
+          "stops pulling instantly",
+          "cures reactivity",
+          "orthopedic",
+          "prevents tracheal collapse",
+          "choke-proof guarantee"
+        ]
+      },
+      "visual_selling_points": [
+        "Anatomical fit diagram highlighting the clear 2-finger gap behind the front legs (armpit-safe zone) and unobstructed shoulder blade movement.",
+        "Close-up of the quick-release neck buckle demonstrating effortless clip-on dressing for nervous or head-shy dogs.",
+        "Detail shot of the locking strap adjuster, stitched reflective trim, and dual front/back welded metal D-rings.",
+        "Clean visual measuring-tape guide (neck base + widest ribcage girth) to reduce sizing returns and build checkout confidence."
+      ]
+    },
+    {
+      "rank": 5,
+      "source_candidate_number": 7,
+      "handle": "stainless-steel-slow-feeder-bowl-set",
+      "product_name": "Non-Slip Stainless Steel Slow Feeder 2-Bowl Set",
+      "chinese_label": "防滑304不锈钢慢食碗两件套",
+      "category": "Pet Supplies > Dog & Cat Supplies > Bowls & Feeders",
+      "shopify_product_type": "Slow Feeder Pet Bowl Set",
+      "target_price_usd": 34.99,
+      "compare_at_price_usd": 44.99,
+      "variants_plan": [
+        {
+          "option_summary": "Cat & Small Dog Set (2 x 1.5 Cup) / Gentle Wave + Swirl Ridges",
+          "price_usd": 32.99,
+          "compare_at_price_usd": 42.99
+        },
+        {
+          "option_summary": "Medium & Large Dog Set (2 x 3 Cup) / Gentle Wave + Swirl Ridges",
+          "price_usd": 34.99,
+          "compare_at_price_usd": 44.99
+        },
+        {
+          "option_summary": "Complete Mealtime Set (2 Steel Slow Bowls + Silicone Spill Mat)",
+          "price_usd": 42.99,
+          "compare_at_price_usd": 54.99
+        }
+      ],
+      "primary_keyword": "stainless steel slow feeder dog bowl",
+      "long_tail_keywords": [
+        "non slip stainless steel slow feeder bowl set",
+        "stainless steel slow feeder bowl for cats and dogs",
+        "dishwasher safe metal slow feed pet bowl",
+        "easy to clean stainless steel maze pet bowl",
+        "shallow stainless steel slow feeder for flat faced pets",
+        "heavy duty metal anti gulping dog bowl",
+        "hygienic non plastic slow feeder cat bowl",
+        "two pack stainless steel slow feeder bowls"
+      ],
+      "search_intent": {
+        "intent_type": "Commercial / Transactional",
+        "buyer_mindset": "Dog and cat owners whose pets inhale meals in seconds—and who want to ditch chewed, scratched plastic maze bowls that trap grease—looking for a hygienic, dishwasher-safe metal slow feeder that stays put on tile or hardwood floors.",
+        "seo_opportunity_note": "Captures both rising cat slow-feeder searches (+23% YoY) and the broader evergreen US shift away from cheap $12 plastic mazes toward stainless steel and non-porous slow feeders. Bundling two progressive-pace 304 stainless steel bowls solves the $25 price floor while acting as a natural high-margin cart cross-sell for both cat and dog shoppers."
+      },
+      "competitor_weaknesses": [
+        "Mass-market hard plastic maze bowls develop micro-scratches from kibble and teeth that trap food oils and odors and get chewed up by determined dogs.",
+        "Tight, jagged plastic labyrinth corners are frustratingly hard to scrub clean of wet food and leave flat-faced breeds unable to reach the bottom.",
+        "Lightweight single bowls slide loudly across hardwood floors or get flipped upside down by eager eaters."
+      ],
+      "differentiation_usp": [
+        "Two-bowl progressive pace set crafted from food-grade 304 stainless steel (one gentle wave ridge for beginners/cats/flat-faced breeds, one deeper open-swirl ridge for eager gulpers).",
+        "Smooth, wide-radius rounded ridges rinse cleanly by hand or in the top rack of the dishwasher—no tight plastic crevices, no chew marks, and no surface scratches.",
+        "Full-ring removable food-grade silicone base grips tile and hardwood floors to stop sliding, clanging, and bowl-flipping during mealtime."
+      ],
+      "ip_compliance_check": {
+        "risk_level": "Low",
+        "notes": "Uses simple, original smooth wave and concentric swirl stampings in 304 stainless steel rather than copying Outward Hound's patented plastic bone, flower, or drop-maze shapes or trademarks. Marketing focuses strictly on calmer mealtime pacing, hygiene, and durability without veterinary disease-prevention claims.",
+        "forbidden_terms_to_avoid": [
+          "Outward Hound",
+          "Fun Feeder",
+          "Slo-Bowl",
+          "West Paw",
+          "SodaPup",
+          "Lickin' Layers",
+          "prevents bloat",
+          "prevents GDV",
+          "cures vomiting",
+          "cures chin acne",
+          "treats digestive disease",
+          "vet recommended"
+        ]
+      },
+      "visual_selling_points": [
+        "Overhead comparison showing the two progressive smooth-ridge patterns (Gentle Wave vs. Swirl) next to dry kibble and wet food.",
+        "Underside detail shot highlighting the full-perimeter removable non-slip silicone ring for floor grip and quiet meals.",
+        "Hygiene comparison graphic contrasting scratched plastic maze crevices against seamless brushed 304 stainless steel going into a dishwasher rack.",
+        "Dual-species lifestyle photos (one cat eating calmly from the 1.5-cup set, one medium dog eating from the 3-cup set) to maximize cross-niche conversion."
+      ]
+    }
+  ]
+}
