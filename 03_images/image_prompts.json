@@ -3,8 +3,8 @@
   "brand": "MorrowPet",
   "total_products": 5,
   "total_images": 25,
-  "generated_images": 12,
-  "pending_images": 13,
+  "generated_images": 25,
+  "pending_images": 0,
   "products": [
     {
       "handle": "stainless-steel-high-side-cat-litter-box",
@@ -171,36 +171,36 @@
           "shot_type": "detail_closeup",
           "filename": "03_detail_closeup.png",
           "relative_path": "03_images/offline-timer-automatic-cat-feeder/03_detail_closeup.png",
-          "status": "pending",
+          "status": "generated",
           "prompt": "1:1 square high-resolution photorealistic macro commercial detail photograph. Subject: Dramatic studio macro close-up of the upper front control interface of a modern matte warm-white offline automatic cat feeder matching the upright 4-liter design, highlighting the crisp recessed soft-white backlit digital LCD clock display showing only clean minimalist time digits 07:30 above four smooth sculpted tactile matte round buttons (NO Wi-Fi icon, NO app symbol, NO brand logo, NO marketing words), with the dark-smoked translucent twist-lock freshness lid seam above and the stainless dispensing chute and brushed 304 stainless steel bowl rim softly blurred below. Lighting & Composition: Clean directional commercial studio lighting emphasizing tactile button craftsmanship, matte warm-white finish, and simple reliable offline hardware design. Shallow depth of field, bright clean neutral studio backdrop. Photorealistic macro product photography. ZERO brand names, ZERO promotional text overlays, ZERO arrows or callouts, ZERO watermarks.",
           "aspect_ratio": "1:1",
-          "width": null,
-          "height": null,
-          "file_size_bytes": null
+          "width": 1254,
+          "height": 1254,
+          "file_size_bytes": 2193773
         },
         {
           "position": 4,
           "shot_type": "painpoint_comparison",
           "filename": "04_painpoint_comparison.png",
           "relative_path": "03_images/offline-timer-automatic-cat-feeder/04_painpoint_comparison.png",
-          "status": "pending",
+          "status": "generated",
           "prompt": "1:1 square high-resolution photorealistic split-screen comparison photograph. Composition: A crisp vertical 50/50 side-by-side split-screen comparison photo divided down the exact center by a thin clean white vertical line. Left side (problem state, cool dim muted lighting): A messy overflowing scratched plastic cat bowl surrounded by scattered stale kibble crumbs on a dull floor next to a tangled mess of chewed thin white power cords and a dim red indicator light on an old black Wi-Fi router box in soft background blur. Right side (clean upgrade state, bright airy sunlit morning lighting): A sleek compact matte warm-white 4-liter offline automatic cat feeder with dark-smoked top lid and 07:30 LCD keypad neatly positioned on a spotless warm oak floor with a tidy measured portion of dry kibble inside its gleaming brushed 304 stainless steel feeding bowl and a neat light-gray braided cord tucked behind it. Purely visual photographic contrast. ZERO text, ZERO words, ZERO letters, ZERO labels, ZERO icons, ZERO checkmarks or X marks, ZERO watermarks, ZERO logos.",
           "aspect_ratio": "1:1",
-          "width": null,
-          "height": null,
-          "file_size_bytes": null
+          "width": 1254,
+          "height": 1254,
+          "file_size_bytes": 2214327
         },
         {
           "position": 5,
           "shot_type": "whats_included_care",
           "filename": "05_whats_included_care.png",
           "relative_path": "03_images/offline-timer-automatic-cat-feeder/05_whats_included_care.png",
-          "status": "pending",
+          "status": "generated",
           "prompt": "1:1 square high-resolution photorealistic studio flat-lay kit photograph. Subject: Neat studio 3/4 overhead knolling flat-lay showing a complete offline automatic cat feeder kit cleanly disassembled for unboxing and care: (1) the compact matte warm-white 4-liter upright feeder body (with clean 4-button LCD panel), (2) the detached dark-smoked translucent twist-lock freshness lid placed neatly beside it, (3) the removable brushed 304 stainless steel feeding bowl and its matching matte warm-white base tray, (4) a neatly coiled light-gray braided chew-resistant USB-C power cord with a compact plain matte white USB wall adapter, and (5) two completely plain blank white square desiccant sachets (zero printing or words on the sachets). Background & Lighting: Bright clean off-white/light-warm-gray seamless studio surface, crisp even overhead commercial softbox lighting with soft contact shadows, neat balanced spacing. Photorealistic studio product photography. ZERO text, ZERO printed letters on sachets or body, ZERO logos, ZERO watermarks, ZERO labels.",
           "aspect_ratio": "1:1",
-          "width": null,
-          "height": null,
-          "file_size_bytes": null
+          "width": 1254,
+          "height": 1254,
+          "file_size_bytes": 1889864
         }
       ]
     },
@@ -213,60 +213,60 @@
           "shot_type": "white_bg_hero",
           "filename": "01_hero_white_bg.png",
           "relative_path": "03_images/chafe-free-front-clip-dog-harness/01_hero_white_bg.png",
-          "status": "pending",
+          "status": "generated",
           "prompt": "1:1 square high-resolution photorealistic e-commerce studio product photograph. Subject: A modern ergonomic padded Y-front no-pull dog harness in matte slate gray structured cleanly in a 3/4 front-angle studio hero view, clearly displaying its cushioned breathable quilted air-mesh Y-shaped chest plate, extended armpit-safe belly strap, reinforced welded matte gunmetal front-chest D-ring, top rear gunmetal D-ring, soft-grip padded top traffic handle, quick-release matte charcoal neck buckle, 4-point independent strap locking adjusters, and subtle 360-degree silver-gray reflective stitched piping along the webbing edges (standard 4-point Y-front geometry, NO martingale back loop). Composition & Lighting: Centered with balanced white margin on a pure solid #FFFFFF seamless studio white background. Crisp commercial e-commerce softbox lighting highlighting the breathable quilted mesh, durable woven nylon straps, and gunmetal hardware, with a soft realistic ground shadow. Photorealistic commercial product photography. ZERO text, ZERO brand logos, ZERO tags, ZERO watermarks, ZERO props.",
           "aspect_ratio": "1:1",
-          "width": null,
-          "height": null,
-          "file_size_bytes": null
+          "width": 1254,
+          "height": 1254,
+          "file_size_bytes": 2641016
         },
         {
           "position": 2,
           "shot_type": "lifestyle_scene",
           "filename": "02_lifestyle_scene.png",
           "relative_path": "03_images/chafe-free-front-clip-dog-harness/02_lifestyle_scene.png",
-          "status": "pending",
+          "status": "generated",
           "prompt": "1:1 square high-resolution photorealistic DTC lifestyle photograph. Subject: A healthy happy medium-large golden retriever walking calmly on a loose matching matte slate-gray leash clipped to the front chest D-ring of a matte slate-gray ergonomic padded Y-front no-pull dog harness with silver-gray reflective trim. The camera angle clearly shows generous comfortable chafe-free clearance space behind the dog's front-leg armpits and natural unrestricted shoulder movement, while the owner's legs and relaxed leash hand appear naturally in soft bokeh. Setting & Lighting: Sunlit modern American neighborhood park walking path lined with warm leafy trees, golden late-afternoon natural sunlight, warm authentic editorial US pet-care DTC lifestyle photography, shallow depth of field. ZERO text, ZERO watermarks, ZERO logos, ZERO graphic overlays.",
           "aspect_ratio": "1:1",
-          "width": null,
-          "height": null,
-          "file_size_bytes": null
+          "width": 1254,
+          "height": 1254,
+          "file_size_bytes": 2555586
         },
         {
           "position": 3,
           "shot_type": "detail_closeup",
           "filename": "03_detail_closeup.png",
           "relative_path": "03_images/chafe-free-front-clip-dog-harness/03_detail_closeup.png",
-          "status": "pending",
+          "status": "generated",
           "prompt": "1:1 square high-resolution photorealistic macro commercial detail photograph. Subject: Dramatic studio macro close-up focusing on the ergonomic front-chest and neck-strap engineering of a matte slate-gray padded Y-front dog harness: razor-sharp detail on the sturdy matte charcoal quick-release neck buckle (slightly unclipped to highlight easy head-shy clip-on dressing), the reinforced welded gunmetal front-chest D-ring anchored with heavy box-X bartack stitching, crisp silver-gray reflective stitched trim along the woven nylon webbing, and plush breathable quilted air-mesh chest padding. Lighting & Composition: Directional commercial studio rim lighting emphasizing heavy-duty stitching, matte metal alloy finish, and soft chafe-free padded edges against a softly blurred light neutral studio backdrop. Photorealistic macro product photography. ZERO text, ZERO callouts, ZERO arrows, ZERO logos, ZERO watermarks.",
           "aspect_ratio": "1:1",
-          "width": null,
-          "height": null,
-          "file_size_bytes": null
+          "width": 1254,
+          "height": 1254,
+          "file_size_bytes": 3510814
         },
         {
           "position": 4,
           "shot_type": "painpoint_comparison",
           "filename": "04_painpoint_comparison.png",
           "relative_path": "03_images/chafe-free-front-clip-dog-harness/04_painpoint_comparison.png",
-          "status": "pending",
+          "status": "generated",
           "prompt": "1:1 square high-resolution photorealistic split-screen comparison photograph. Composition: A crisp vertical 50/50 side-by-side split-screen comparison photo divided down the exact center by a thin clean white vertical line. Left side (problem state, cool dim overcast lighting): A narrow, thin, cheap twisted red nylon strap harness sitting tightly jammed directly inside a short-haired dog's front-leg armpit, pinching the fur with tangled loose strap slack on a drab dull concrete sidewalk. Right side (clean upgrade state, bright warm sunlit lighting): The sleek matte slate-gray padded Y-front dog harness fitted cleanly on a calm dog along a sunlit park path, clearly showing the wide cushioned Y-chest plate, generous chafe-free clearance gap behind the front legs, and neat locked webbing straps with gunmetal front clip. Purely visual photographic contrast. ZERO text, ZERO words, ZERO letters, ZERO labels, ZERO icons, ZERO checkmarks or X marks, ZERO watermarks, ZERO logos.",
           "aspect_ratio": "1:1",
-          "width": null,
-          "height": null,
-          "file_size_bytes": null
+          "width": 1254,
+          "height": 1254,
+          "file_size_bytes": 3147058
         },
         {
           "position": 5,
           "shot_type": "whats_included_care",
           "filename": "05_whats_included_care.png",
           "relative_path": "03_images/chafe-free-front-clip-dog-harness/05_whats_included_care.png",
-          "status": "pending",
+          "status": "generated",
           "prompt": "1:1 square high-resolution photorealistic studio flat-lay kit photograph. Subject: Neat studio 3/4 overhead knolling flat-lay showing a complete dog walk training kit cleanly arranged: (1) the matte slate-gray padded Y-front no-pull dog harness laid open symmetrically to display its breathable Y-front chest plate, 4-point strap adjusters, quick-release neck buckle, welded gunmetal front and rear D-rings, soft top handle, and reflective stitching, and (2) the matching neatly coiled 5-foot matte slate-gray dual-clip padded training leash with two matte gunmetal swivel clasps and matching reflective trim. Background & Lighting: Bright clean off-white/light-warm-gray seamless studio surface, crisp even overhead commercial softbox lighting with soft contact shadows, neat balanced spacing. Photorealistic studio product photography. ZERO text, ZERO hangtags, ZERO logos, ZERO watermarks, ZERO labels.",
           "aspect_ratio": "1:1",
-          "width": null,
-          "height": null,
-          "file_size_bytes": null
+          "width": 1254,
+          "height": 1254,
+          "file_size_bytes": 3043948
         }
       ]
     },
@@ -279,60 +279,60 @@
           "shot_type": "white_bg_hero",
           "filename": "01_hero_white_bg.png",
           "relative_path": "03_images/stainless-steel-slow-feeder-bowl-set/01_hero_white_bg.png",
-          "status": "pending",
+          "status": "generated",
           "prompt": "1:1 square high-resolution photorealistic e-commerce studio product photograph. Subject: A matching 2-bowl progressive-pace slow feeder pet bowl set crafted from heavy-gauge brushed 304 stainless steel placed neatly side-by-side in a 3/4 high-angle studio hero view: the left bowl features wide-radius smooth softly rolling concentric wave ridges stamped from single-piece stainless steel, and the right bowl features slightly deeper smooth continuous open-swirl concentric metal ridges (original simple rounded metal geometry, zero plastic parts or jagged shapes). Both spotless empty bowls sit snugly on sleek matte dark-charcoal full-perimeter non-slip silicone base rings visible along the bottom outer edge. Composition & Lighting: Centered with balanced white margin on a pure solid #FFFFFF seamless studio white background. Crisp commercial e-commerce softbox lighting highlighting the non-porous satin brushed 304 stainless steel sheen, smooth rounded ridges, and matte charcoal silicone grip base, with soft natural ground shadows. Photorealistic commercial product photography. ZERO text, ZERO logos, ZERO watermarks, ZERO labels, ZERO props.",
           "aspect_ratio": "1:1",
-          "width": null,
-          "height": null,
-          "file_size_bytes": null
+          "width": 1254,
+          "height": 1254,
+          "file_size_bytes": 1643061
         },
         {
           "position": 2,
           "shot_type": "lifestyle_scene",
           "filename": "02_lifestyle_scene.png",
           "relative_path": "03_images/stainless-steel-slow-feeder-bowl-set/02_lifestyle_scene.png",
-          "status": "pending",
+          "status": "generated",
           "prompt": "1:1 square high-resolution photorealistic DTC lifestyle photograph. Subject: A healthy happy medium-sized golden-tan mixed-breed dog calmly eating dry kibble spread naturally around the smooth concentric metal ridges of a brushed 304 stainless steel slow-feeder bowl, while the second matching brushed stainless steel gentle-wave slow-feeder bowl sits neatly beside it on a sleek matte dark-charcoal raised-edge silicone feeding spill mat (both bowls firmly planted with zero sliding). Setting & Lighting: A bright, tidy modern American home kitchen with warm natural oak hardwood flooring, matte off-white lower cabinets in soft background bokeh, and warm morning window sunlight streaming across the floor. Authentic high-end US pet-care DTC lifestyle photography, warm natural tones, shallow depth of field. ZERO text, ZERO watermarks, ZERO logos, ZERO graphic overlays.",
           "aspect_ratio": "1:1",
-          "width": null,
-          "height": null,
-          "file_size_bytes": null
+          "width": 1254,
+          "height": 1254,
+          "file_size_bytes": 2276146
         },
         {
           "position": 3,
           "shot_type": "detail_closeup",
           "filename": "03_detail_closeup.png",
           "relative_path": "03_images/stainless-steel-slow-feeder-bowl-set/03_detail_closeup.png",
-          "status": "pending",
+          "status": "generated",
           "prompt": "1:1 square high-resolution photorealistic macro commercial detail photograph. Subject: Dramatic studio macro close-up showcasing the dual craftsmanship features of a brushed 304 stainless steel slow feeder bowl: one bowl in sharp foreground angle displaying its silky smooth, wide-radius rounded stamped concentric stainless steel ridges with fine non-porous satin brushed grain and zero hard-to-clean crevices, paired with the edge of the second bowl slightly tilted beside it to reveal its precision removable full-perimeter matte dark-charcoal food-grade silicone non-slip base ring gripping the bottom rim. Lighting & Composition: Clean directional studio lighting with soft specular highlights along the brushed 304 steel curves and matte silicone texture, shallow depth of field, bright clean neutral studio backdrop. Photorealistic macro product photography. ZERO text, ZERO arrows, ZERO labels, ZERO logos, ZERO watermarks.",
           "aspect_ratio": "1:1",
-          "width": null,
-          "height": null,
-          "file_size_bytes": null
+          "width": 1254,
+          "height": 1254,
+          "file_size_bytes": 2352281
         },
         {
           "position": 4,
           "shot_type": "painpoint_comparison",
           "filename": "04_painpoint_comparison.png",
           "relative_path": "03_images/stainless-steel-slow-feeder-bowl-set/04_painpoint_comparison.png",
-          "status": "pending",
+          "status": "generated",
           "prompt": "1:1 square high-resolution photorealistic split-screen comparison photograph. Composition: A crisp vertical 50/50 side-by-side split-screen comparison photo divided down the exact center by a thin clean white vertical line. Left side (problem state, cool dim muted lighting): An old heavily chewed, deeply scratched bright-blue cheap hard plastic labyrinth dog bowl with narrow jagged plastic crevices trapping greasy kibble dust and scattered kibble spilled across a dull scuffed floor. Right side (clean upgrade state, bright airy sunlit lighting): The pristine brushed 304 stainless steel 2-bowl slow feeder set with smooth wide-radius rounded concentric metal ridges and matte dark-charcoal silicone non-slip base rings resting spotlessly on a sunlit warm oak floor. Purely visual photographic contrast. ZERO text, ZERO words, ZERO letters, ZERO labels, ZERO icons, ZERO checkmarks or X marks, ZERO watermarks, ZERO logos.",
           "aspect_ratio": "1:1",
-          "width": null,
-          "height": null,
-          "file_size_bytes": null
+          "width": 1254,
+          "height": 1254,
+          "file_size_bytes": 2501325
         },
         {
           "position": 5,
           "shot_type": "whats_included_care",
           "filename": "05_whats_included_care.png",
           "relative_path": "03_images/stainless-steel-slow-feeder-bowl-set/05_whats_included_care.png",
-          "status": "pending",
+          "status": "generated",
           "prompt": "1:1 square high-resolution photorealistic studio flat-lay kit photograph. Subject: Neat studio 3/4 overhead knolling flat-lay showing a complete stainless steel slow feeder mealtime set cleanly arranged: (1) the brushed 304 stainless steel Gentle Wave slow-feeder bowl, (2) the brushed 304 stainless steel Open Swirl slow-feeder bowl, (3) one removable matte dark-charcoal full-perimeter food-grade silicone non-slip base ring placed neatly beside the second bowl to highlight easy dishwasher removal, and (4) the matching rectangular matte dark-charcoal raised-edge silicone feeding spill mat laid flat neatly alongside them. Background & Lighting: Bright clean off-white/light-warm-gray seamless studio surface, crisp even overhead commercial softbox lighting with subtle soft contact shadows, neat balanced spacing. Photorealistic studio product photography. ZERO text, ZERO logos, ZERO watermarks, ZERO labels.",
           "aspect_ratio": "1:1",
-          "width": null,
-          "height": null,
-          "file_size_bytes": null
+          "width": 1254,
+          "height": 1254,
+          "file_size_bytes": 2140621
         }
       ]
     }
