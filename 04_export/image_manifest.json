@@ -1,6 +1,7 @@
 [
   {
     "file": "03_images/stainless-steel-high-side-cat-litter-box/01_hero_white_bg.png",
+    "flat_filename": "stainless-steel-high-side-cat-litter-box__01_hero_white_bg.png",
     "handle": "stainless-steel-high-side-cat-litter-box",
     "position": 1,
     "alt_text": "High-sided stainless steel cat litter box with clip-on splash shield on a white background",
@@ -9,6 +10,7 @@
   },
   {
     "file": "03_images/stainless-steel-high-side-cat-litter-box/02_lifestyle_scene.png",
+    "flat_filename": "stainless-steel-high-side-cat-litter-box__02_lifestyle_scene.png",
     "handle": "stainless-steel-high-side-cat-litter-box",
     "position": 2,
     "alt_text": "Large cat standing in an extra large stainless steel litter box in a modern apartment bathroom",
@@ -17,6 +19,7 @@
   },
   {
     "file": "03_images/stainless-steel-high-side-cat-litter-box/03_detail_closeup.png",
+    "flat_filename": "stainless-steel-high-side-cat-litter-box__03_detail_closeup.png",
     "handle": "stainless-steel-high-side-cat-litter-box",
     "position": 3,
     "alt_text": "Close-up of rolled paw-safe rim and seamless brushed 304 stainless steel corner of the litter pan",
@@ -25,6 +28,7 @@
   },
   {
     "file": "03_images/stainless-steel-high-side-cat-litter-box/04_painpoint_comparison.png",
+    "flat_filename": "stainless-steel-high-side-cat-litter-box__04_painpoint_comparison.png",
     "handle": "stainless-steel-high-side-cat-litter-box",
     "position": 4,
     "alt_text": "Scratched, stained plastic litter tray beside a smooth non-porous metal cat litter pan",
@@ -33,6 +37,7 @@
   },
   {
     "file": "03_images/stainless-steel-high-side-cat-litter-box/05_whats_included_care.png",
+    "flat_filename": "stainless-steel-high-side-cat-litter-box__05_whats_included_care.png",
     "handle": "stainless-steel-high-side-cat-litter-box",
     "position": 5,
     "alt_text": "Stainless steel litter box, high shield, steel scoop and catch mat laid out with a care guide",
@@ -41,6 +46,7 @@
   },
   {
     "file": "03_images/quiet-stainless-cat-water-fountain/01_hero_white_bg.png",
+    "flat_filename": "quiet-stainless-cat-water-fountain__01_hero_white_bg.png",
     "handle": "quiet-stainless-cat-water-fountain",
     "position": 1,
     "alt_text": "Quiet stainless steel cat water fountain with gentle domed water stream on a white background",
@@ -49,6 +55,7 @@
   },
   {
     "file": "03_images/quiet-stainless-cat-water-fountain/02_lifestyle_scene.png",
+    "flat_filename": "quiet-stainless-cat-water-fountain__02_lifestyle_scene.png",
     "handle": "quiet-stainless-cat-water-fountain",
     "position": 2,
     "alt_text": "Cat drinking from a stainless steel water fountain beside a bed in a calm bedroom",
@@ -57,6 +64,7 @@
   },
   {
     "file": "03_images/quiet-stainless-cat-water-fountain/03_detail_closeup.png",
+    "flat_filename": "quiet-stainless-cat-water-fountain__03_detail_closeup.png",
     "handle": "quiet-stainless-cat-water-fountain",
     "position": 3,
     "alt_text": "Close-up of the snap-open low-noise pump housing and carbon filter inside the steel fountain",
@@ -65,6 +73,7 @@
   },
   {
     "file": "03_images/quiet-stainless-cat-water-fountain/04_painpoint_comparison.png",
+    "flat_filename": "quiet-stainless-cat-water-fountain__04_painpoint_comparison.png",
     "handle": "quiet-stainless-cat-water-fountain",
     "position": 4,
     "alt_text": "Slimy plastic flower fountain next to a clean brushed 304 stainless steel cat water fountain",
@@ -73,6 +82,7 @@
   },
   {
     "file": "03_images/quiet-stainless-cat-water-fountain/05_whats_included_care.png",
+    "flat_filename": "quiet-stainless-cat-water-fountain__05_whats_included_care.png",
     "handle": "quiet-stainless-cat-water-fountain",
     "position": 5,
     "alt_text": "Fountain parts, carbon filters, foam pre-filters and micro brush kit laid out with cleaning steps",
@@ -81,6 +91,7 @@
   },
   {
     "file": "03_images/offline-timer-automatic-cat-feeder/01_hero_white_bg.png",
+    "flat_filename": "offline-timer-automatic-cat-feeder__01_hero_white_bg.png",
     "handle": "offline-timer-automatic-cat-feeder",
     "position": 1,
     "alt_text": "Offline timer automatic cat feeder in matte warm white with stainless steel bowl on a white background",
@@ -89,6 +100,7 @@
   },
   {
     "file": "03_images/offline-timer-automatic-cat-feeder/02_lifestyle_scene.png",
+    "flat_filename": "offline-timer-automatic-cat-feeder__02_lifestyle_scene.png",
     "handle": "offline-timer-automatic-cat-feeder",
     "position": 2,
     "alt_text": "Cat eating from a no WiFi automatic cat feeder on a kitchen floor near a window",
@@ -97,6 +109,7 @@
   },
   {
     "file": "03_images/offline-timer-automatic-cat-feeder/03_detail_closeup.png",
+    "flat_filename": "offline-timer-automatic-cat-feeder__03_detail_closeup.png",
     "handle": "offline-timer-automatic-cat-feeder",
     "position": 3,
     "alt_text": "Close-up of the backlit 4-button LCD keypad used to program meal times on the cat feeder",
@@ -105,6 +118,7 @@
   },
   {
     "file": "03_images/offline-timer-automatic-cat-feeder/04_painpoint_comparison.png",
+    "flat_filename": "offline-timer-automatic-cat-feeder__04_painpoint_comparison.png",
     "handle": "offline-timer-automatic-cat-feeder",
     "position": 4,
     "alt_text": "Cluttered smartphone feeder app compared with a simple offline keypad on the MorrowPet feeder",
@@ -113,6 +127,7 @@
   },
   {
     "file": "03_images/offline-timer-automatic-cat-feeder/05_whats_included_care.png",
+    "flat_filename": "offline-timer-automatic-cat-feeder__05_whats_included_care.png",
     "handle": "offline-timer-automatic-cat-feeder",
     "position": 5,
     "alt_text": "Automatic cat feeder with desiccant packs, spare steel bowl, USB-C cord and quick-start guide",
@@ -121,6 +136,7 @@
   },
   {
     "file": "03_images/chafe-free-front-clip-dog-harness/01_hero_white_bg.png",
+    "flat_filename": "chafe-free-front-clip-dog-harness__01_hero_white_bg.png",
     "handle": "chafe-free-front-clip-dog-harness",
     "position": 1,
     "alt_text": "Padded front clip no pull dog harness in slate gray with front and back D-rings on a white background",
@@ -129,6 +145,7 @@
   },
   {
     "file": "03_images/chafe-free-front-clip-dog-harness/02_lifestyle_scene.png",
+    "flat_filename": "chafe-free-front-clip-dog-harness__02_lifestyle_scene.png",
     "handle": "chafe-free-front-clip-dog-harness",
     "position": 2,
     "alt_text": "Medium dog walking on a loose leash in a city park wearing a reflective front clip harness",
@@ -137,6 +154,7 @@
   },
   {
     "file": "03_images/chafe-free-front-clip-dog-harness/03_detail_closeup.png",
+    "flat_filename": "chafe-free-front-clip-dog-harness__03_detail_closeup.png",
     "handle": "chafe-free-front-clip-dog-harness",
     "position": 3,
     "alt_text": "Close-up of the quick-release neck buckle and locking strap adjuster on the padded dog harness",
@@ -145,6 +163,7 @@
   },
   {
     "file": "03_images/chafe-free-front-clip-dog-harness/04_painpoint_comparison.png",
+    "flat_filename": "chafe-free-front-clip-dog-harness__04_painpoint_comparison.png",
     "handle": "chafe-free-front-clip-dog-harness",
     "position": 4,
     "alt_text": "Narrow strap rubbing a dog's armpit compared with a Y-front harness sitting behind the front legs",
@@ -153,6 +172,7 @@
   },
   {
     "file": "03_images/chafe-free-front-clip-dog-harness/05_whats_included_care.png",
+    "flat_filename": "chafe-free-front-clip-dog-harness__05_whats_included_care.png",
     "handle": "chafe-free-front-clip-dog-harness",
     "position": 5,
     "alt_text": "Dog harness, dual-clip training leash and measuring tape sizing guide laid out on a table",
@@ -161,6 +181,7 @@
   },
   {
     "file": "03_images/stainless-steel-slow-feeder-bowl-set/01_hero_white_bg.png",
+    "flat_filename": "stainless-steel-slow-feeder-bowl-set__01_hero_white_bg.png",
     "handle": "stainless-steel-slow-feeder-bowl-set",
     "position": 1,
     "alt_text": "Two stainless steel slow feeder bowls with wave and swirl ridges on a white background",
@@ -169,6 +190,7 @@
   },
   {
     "file": "03_images/stainless-steel-slow-feeder-bowl-set/02_lifestyle_scene.png",
+    "flat_filename": "stainless-steel-slow-feeder-bowl-set__02_lifestyle_scene.png",
     "handle": "stainless-steel-slow-feeder-bowl-set",
     "position": 2,
     "alt_text": "Medium dog eating calmly from a non-slip stainless steel slow feeder bowl on a hardwood floor",
@@ -177,6 +199,7 @@
   },
   {
     "file": "03_images/stainless-steel-slow-feeder-bowl-set/03_detail_closeup.png",
+    "flat_filename": "stainless-steel-slow-feeder-bowl-set__03_detail_closeup.png",
     "handle": "stainless-steel-slow-feeder-bowl-set",
     "position": 3,
     "alt_text": "Underside view of the removable non-slip silicone ring on a 304 stainless steel slow feeder bowl",
@@ -185,6 +208,7 @@
   },
   {
     "file": "03_images/stainless-steel-slow-feeder-bowl-set/04_painpoint_comparison.png",
+    "flat_filename": "stainless-steel-slow-feeder-bowl-set__04_painpoint_comparison.png",
     "handle": "stainless-steel-slow-feeder-bowl-set",
     "position": 4,
     "alt_text": "Scratched plastic maze bowl compared with a seamless steel slow feeder going into a dishwasher rack",
@@ -193,6 +217,7 @@
   },
   {
     "file": "03_images/stainless-steel-slow-feeder-bowl-set/05_whats_included_care.png",
+    "flat_filename": "stainless-steel-slow-feeder-bowl-set__05_whats_included_care.png",
     "handle": "stainless-steel-slow-feeder-bowl-set",
     "position": 5,
     "alt_text": "Slow feeder bowl set with silicone spill mat and care instructions for cats and dogs",

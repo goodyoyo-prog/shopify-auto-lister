@@ -1,0 +1,5 @@
+04_export/shopify_files_upload/
+__pycache__/
+*.pyc
+.env
+.env.*
