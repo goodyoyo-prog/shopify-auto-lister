@@ -1,129 +1,9 @@
 [
   {
-    "file": "03_images/chafe-free-front-clip-dog-harness/01_hero_white_bg.png",
-    "handle": "chafe-free-front-clip-dog-harness",
-    "position": 1,
-    "alt_text": "Chafe-Free Front Clip No Pull Dog Harness, Padded and Reflective - image 1",
-    "file_size_bytes": 2641016,
-    "image_src": "https://cdn.morrowpet.com/products/chafe-free-front-clip-dog-harness/01_hero_white_bg.png"
-  },
-  {
-    "file": "03_images/chafe-free-front-clip-dog-harness/02_lifestyle_scene.png",
-    "handle": "chafe-free-front-clip-dog-harness",
-    "position": 2,
-    "alt_text": "Chafe-Free Front Clip No Pull Dog Harness, Padded and Reflective - image 2",
-    "file_size_bytes": 2555586,
-    "image_src": "https://cdn.morrowpet.com/products/chafe-free-front-clip-dog-harness/02_lifestyle_scene.png"
-  },
-  {
-    "file": "03_images/chafe-free-front-clip-dog-harness/03_detail_closeup.png",
-    "handle": "chafe-free-front-clip-dog-harness",
-    "position": 3,
-    "alt_text": "Chafe-Free Front Clip No Pull Dog Harness, Padded and Reflective - image 3",
-    "file_size_bytes": 3510814,
-    "image_src": "https://cdn.morrowpet.com/products/chafe-free-front-clip-dog-harness/03_detail_closeup.png"
-  },
-  {
-    "file": "03_images/chafe-free-front-clip-dog-harness/04_painpoint_comparison.png",
-    "handle": "chafe-free-front-clip-dog-harness",
-    "position": 4,
-    "alt_text": "Chafe-Free Front Clip No Pull Dog Harness, Padded and Reflective - image 4",
-    "file_size_bytes": 3147058,
-    "image_src": "https://cdn.morrowpet.com/products/chafe-free-front-clip-dog-harness/04_painpoint_comparison.png"
-  },
-  {
-    "file": "03_images/chafe-free-front-clip-dog-harness/05_whats_included_care.png",
-    "handle": "chafe-free-front-clip-dog-harness",
-    "position": 5,
-    "alt_text": "Chafe-Free Front Clip No Pull Dog Harness, Padded and Reflective - image 5",
-    "file_size_bytes": 3043948,
-    "image_src": "https://cdn.morrowpet.com/products/chafe-free-front-clip-dog-harness/05_whats_included_care.png"
-  },
-  {
-    "file": "03_images/offline-timer-automatic-cat-feeder/01_hero_white_bg.png",
-    "handle": "offline-timer-automatic-cat-feeder",
-    "position": 1,
-    "alt_text": "Offline Timer Automatic Cat Feeder, No WiFi, with Stainless Steel Bowl - image 1",
-    "file_size_bytes": 633734,
-    "image_src": "https://cdn.morrowpet.com/products/offline-timer-automatic-cat-feeder/01_hero_white_bg.png"
-  },
-  {
-    "file": "03_images/offline-timer-automatic-cat-feeder/02_lifestyle_scene.png",
-    "handle": "offline-timer-automatic-cat-feeder",
-    "position": 2,
-    "alt_text": "Offline Timer Automatic Cat Feeder, No WiFi, with Stainless Steel Bowl - image 2",
-    "file_size_bytes": 1424376,
-    "image_src": "https://cdn.morrowpet.com/products/offline-timer-automatic-cat-feeder/02_lifestyle_scene.png"
-  },
-  {
-    "file": "03_images/offline-timer-automatic-cat-feeder/03_detail_closeup.png",
-    "handle": "offline-timer-automatic-cat-feeder",
-    "position": 3,
-    "alt_text": "Offline Timer Automatic Cat Feeder, No WiFi, with Stainless Steel Bowl - image 3",
-    "file_size_bytes": 2193773,
-    "image_src": "https://cdn.morrowpet.com/products/offline-timer-automatic-cat-feeder/03_detail_closeup.png"
-  },
-  {
-    "file": "03_images/offline-timer-automatic-cat-feeder/04_painpoint_comparison.png",
-    "handle": "offline-timer-automatic-cat-feeder",
-    "position": 4,
-    "alt_text": "Offline Timer Automatic Cat Feeder, No WiFi, with Stainless Steel Bowl - image 4",
-    "file_size_bytes": 2214327,
-    "image_src": "https://cdn.morrowpet.com/products/offline-timer-automatic-cat-feeder/04_painpoint_comparison.png"
-  },
-  {
-    "file": "03_images/offline-timer-automatic-cat-feeder/05_whats_included_care.png",
-    "handle": "offline-timer-automatic-cat-feeder",
-    "position": 5,
-    "alt_text": "Offline Timer Automatic Cat Feeder, No WiFi, with Stainless Steel Bowl - image 5",
-    "file_size_bytes": 1889864,
-    "image_src": "https://cdn.morrowpet.com/products/offline-timer-automatic-cat-feeder/05_whats_included_care.png"
-  },
-  {
-    "file": "03_images/quiet-stainless-cat-water-fountain/01_hero_white_bg.png",
-    "handle": "quiet-stainless-cat-water-fountain",
-    "position": 1,
-    "alt_text": "Quiet Stainless Steel Cat Water Fountain with Carbon Filters - image 1",
-    "file_size_bytes": 676467,
-    "image_src": "https://cdn.morrowpet.com/products/quiet-stainless-cat-water-fountain/01_hero_white_bg.png"
-  },
-  {
-    "file": "03_images/quiet-stainless-cat-water-fountain/02_lifestyle_scene.png",
-    "handle": "quiet-stainless-cat-water-fountain",
-    "position": 2,
-    "alt_text": "Quiet Stainless Steel Cat Water Fountain with Carbon Filters - image 2",
-    "file_size_bytes": 1408513,
-    "image_src": "https://cdn.morrowpet.com/products/quiet-stainless-cat-water-fountain/02_lifestyle_scene.png"
-  },
-  {
-    "file": "03_images/quiet-stainless-cat-water-fountain/03_detail_closeup.png",
-    "handle": "quiet-stainless-cat-water-fountain",
-    "position": 3,
-    "alt_text": "Quiet Stainless Steel Cat Water Fountain with Carbon Filters - image 3",
-    "file_size_bytes": 1045595,
-    "image_src": "https://cdn.morrowpet.com/products/quiet-stainless-cat-water-fountain/03_detail_closeup.png"
-  },
-  {
-    "file": "03_images/quiet-stainless-cat-water-fountain/04_painpoint_comparison.png",
-    "handle": "quiet-stainless-cat-water-fountain",
-    "position": 4,
-    "alt_text": "Quiet Stainless Steel Cat Water Fountain with Carbon Filters - image 4",
-    "file_size_bytes": 1307463,
-    "image_src": "https://cdn.morrowpet.com/products/quiet-stainless-cat-water-fountain/04_painpoint_comparison.png"
-  },
-  {
-    "file": "03_images/quiet-stainless-cat-water-fountain/05_whats_included_care.png",
-    "handle": "quiet-stainless-cat-water-fountain",
-    "position": 5,
-    "alt_text": "Quiet Stainless Steel Cat Water Fountain with Carbon Filters - image 5",
-    "file_size_bytes": 1005184,
-    "image_src": "https://cdn.morrowpet.com/products/quiet-stainless-cat-water-fountain/05_whats_included_care.png"
-  },
-  {
     "file": "03_images/stainless-steel-high-side-cat-litter-box/01_hero_white_bg.png",
     "handle": "stainless-steel-high-side-cat-litter-box",
     "position": 1,
-    "alt_text": "High-Sided Stainless Steel Cat Litter Box with Clip-On Splash Shield - image 1",
+    "alt_text": "High-sided stainless steel cat litter box with clip-on splash shield on a white background",
     "file_size_bytes": 662102,
     "image_src": "https://cdn.morrowpet.com/products/stainless-steel-high-side-cat-litter-box/01_hero_white_bg.png"
   },
@@ -131,7 +11,7 @@
     "file": "03_images/stainless-steel-high-side-cat-litter-box/02_lifestyle_scene.png",
     "handle": "stainless-steel-high-side-cat-litter-box",
     "position": 2,
-    "alt_text": "High-Sided Stainless Steel Cat Litter Box with Clip-On Splash Shield - image 2",
+    "alt_text": "Large cat standing in an extra large stainless steel litter box in a modern apartment bathroom",
     "file_size_bytes": 1490995,
     "image_src": "https://cdn.morrowpet.com/products/stainless-steel-high-side-cat-litter-box/02_lifestyle_scene.png"
   },
@@ -139,7 +19,7 @@
     "file": "03_images/stainless-steel-high-side-cat-litter-box/03_detail_closeup.png",
     "handle": "stainless-steel-high-side-cat-litter-box",
     "position": 3,
-    "alt_text": "High-Sided Stainless Steel Cat Litter Box with Clip-On Splash Shield - image 3",
+    "alt_text": "Close-up of rolled paw-safe rim and seamless brushed 304 stainless steel corner of the litter pan",
     "file_size_bytes": 1039464,
     "image_src": "https://cdn.morrowpet.com/products/stainless-steel-high-side-cat-litter-box/03_detail_closeup.png"
   },
@@ -147,7 +27,7 @@
     "file": "03_images/stainless-steel-high-side-cat-litter-box/04_painpoint_comparison.png",
     "handle": "stainless-steel-high-side-cat-litter-box",
     "position": 4,
-    "alt_text": "High-Sided Stainless Steel Cat Litter Box with Clip-On Splash Shield - image 4",
+    "alt_text": "Scratched, stained plastic litter tray beside a smooth non-porous metal cat litter pan",
     "file_size_bytes": 1623024,
     "image_src": "https://cdn.morrowpet.com/products/stainless-steel-high-side-cat-litter-box/04_painpoint_comparison.png"
   },
@@ -155,15 +35,135 @@
     "file": "03_images/stainless-steel-high-side-cat-litter-box/05_whats_included_care.png",
     "handle": "stainless-steel-high-side-cat-litter-box",
     "position": 5,
-    "alt_text": "High-Sided Stainless Steel Cat Litter Box with Clip-On Splash Shield - image 5",
+    "alt_text": "Stainless steel litter box, high shield, steel scoop and catch mat laid out with a care guide",
     "file_size_bytes": 942027,
     "image_src": "https://cdn.morrowpet.com/products/stainless-steel-high-side-cat-litter-box/05_whats_included_care.png"
+  },
+  {
+    "file": "03_images/quiet-stainless-cat-water-fountain/01_hero_white_bg.png",
+    "handle": "quiet-stainless-cat-water-fountain",
+    "position": 1,
+    "alt_text": "Quiet stainless steel cat water fountain with gentle domed water stream on a white background",
+    "file_size_bytes": 676467,
+    "image_src": "https://cdn.morrowpet.com/products/quiet-stainless-cat-water-fountain/01_hero_white_bg.png"
+  },
+  {
+    "file": "03_images/quiet-stainless-cat-water-fountain/02_lifestyle_scene.png",
+    "handle": "quiet-stainless-cat-water-fountain",
+    "position": 2,
+    "alt_text": "Cat drinking from a stainless steel water fountain beside a bed in a calm bedroom",
+    "file_size_bytes": 1408513,
+    "image_src": "https://cdn.morrowpet.com/products/quiet-stainless-cat-water-fountain/02_lifestyle_scene.png"
+  },
+  {
+    "file": "03_images/quiet-stainless-cat-water-fountain/03_detail_closeup.png",
+    "handle": "quiet-stainless-cat-water-fountain",
+    "position": 3,
+    "alt_text": "Close-up of the snap-open low-noise pump housing and carbon filter inside the steel fountain",
+    "file_size_bytes": 1045595,
+    "image_src": "https://cdn.morrowpet.com/products/quiet-stainless-cat-water-fountain/03_detail_closeup.png"
+  },
+  {
+    "file": "03_images/quiet-stainless-cat-water-fountain/04_painpoint_comparison.png",
+    "handle": "quiet-stainless-cat-water-fountain",
+    "position": 4,
+    "alt_text": "Slimy plastic flower fountain next to a clean brushed 304 stainless steel cat water fountain",
+    "file_size_bytes": 1307463,
+    "image_src": "https://cdn.morrowpet.com/products/quiet-stainless-cat-water-fountain/04_painpoint_comparison.png"
+  },
+  {
+    "file": "03_images/quiet-stainless-cat-water-fountain/05_whats_included_care.png",
+    "handle": "quiet-stainless-cat-water-fountain",
+    "position": 5,
+    "alt_text": "Fountain parts, carbon filters, foam pre-filters and micro brush kit laid out with cleaning steps",
+    "file_size_bytes": 1005184,
+    "image_src": "https://cdn.morrowpet.com/products/quiet-stainless-cat-water-fountain/05_whats_included_care.png"
+  },
+  {
+    "file": "03_images/offline-timer-automatic-cat-feeder/01_hero_white_bg.png",
+    "handle": "offline-timer-automatic-cat-feeder",
+    "position": 1,
+    "alt_text": "Offline timer automatic cat feeder in matte warm white with stainless steel bowl on a white background",
+    "file_size_bytes": 633734,
+    "image_src": "https://cdn.morrowpet.com/products/offline-timer-automatic-cat-feeder/01_hero_white_bg.png"
+  },
+  {
+    "file": "03_images/offline-timer-automatic-cat-feeder/02_lifestyle_scene.png",
+    "handle": "offline-timer-automatic-cat-feeder",
+    "position": 2,
+    "alt_text": "Cat eating from a no WiFi automatic cat feeder on a kitchen floor near a window",
+    "file_size_bytes": 1424376,
+    "image_src": "https://cdn.morrowpet.com/products/offline-timer-automatic-cat-feeder/02_lifestyle_scene.png"
+  },
+  {
+    "file": "03_images/offline-timer-automatic-cat-feeder/03_detail_closeup.png",
+    "handle": "offline-timer-automatic-cat-feeder",
+    "position": 3,
+    "alt_text": "Close-up of the backlit 4-button LCD keypad used to program meal times on the cat feeder",
+    "file_size_bytes": 2193773,
+    "image_src": "https://cdn.morrowpet.com/products/offline-timer-automatic-cat-feeder/03_detail_closeup.png"
+  },
+  {
+    "file": "03_images/offline-timer-automatic-cat-feeder/04_painpoint_comparison.png",
+    "handle": "offline-timer-automatic-cat-feeder",
+    "position": 4,
+    "alt_text": "Cluttered smartphone feeder app compared with a simple offline keypad on the MorrowPet feeder",
+    "file_size_bytes": 2214327,
+    "image_src": "https://cdn.morrowpet.com/products/offline-timer-automatic-cat-feeder/04_painpoint_comparison.png"
+  },
+  {
+    "file": "03_images/offline-timer-automatic-cat-feeder/05_whats_included_care.png",
+    "handle": "offline-timer-automatic-cat-feeder",
+    "position": 5,
+    "alt_text": "Automatic cat feeder with desiccant packs, spare steel bowl, USB-C cord and quick-start guide",
+    "file_size_bytes": 1889864,
+    "image_src": "https://cdn.morrowpet.com/products/offline-timer-automatic-cat-feeder/05_whats_included_care.png"
+  },
+  {
+    "file": "03_images/chafe-free-front-clip-dog-harness/01_hero_white_bg.png",
+    "handle": "chafe-free-front-clip-dog-harness",
+    "position": 1,
+    "alt_text": "Padded front clip no pull dog harness in slate gray with front and back D-rings on a white background",
+    "file_size_bytes": 2641016,
+    "image_src": "https://cdn.morrowpet.com/products/chafe-free-front-clip-dog-harness/01_hero_white_bg.png"
+  },
+  {
+    "file": "03_images/chafe-free-front-clip-dog-harness/02_lifestyle_scene.png",
+    "handle": "chafe-free-front-clip-dog-harness",
+    "position": 2,
+    "alt_text": "Medium dog walking on a loose leash in a city park wearing a reflective front clip harness",
+    "file_size_bytes": 2555586,
+    "image_src": "https://cdn.morrowpet.com/products/chafe-free-front-clip-dog-harness/02_lifestyle_scene.png"
+  },
+  {
+    "file": "03_images/chafe-free-front-clip-dog-harness/03_detail_closeup.png",
+    "handle": "chafe-free-front-clip-dog-harness",
+    "position": 3,
+    "alt_text": "Close-up of the quick-release neck buckle and locking strap adjuster on the padded dog harness",
+    "file_size_bytes": 3510814,
+    "image_src": "https://cdn.morrowpet.com/products/chafe-free-front-clip-dog-harness/03_detail_closeup.png"
+  },
+  {
+    "file": "03_images/chafe-free-front-clip-dog-harness/04_painpoint_comparison.png",
+    "handle": "chafe-free-front-clip-dog-harness",
+    "position": 4,
+    "alt_text": "Narrow strap rubbing a dog's armpit compared with a Y-front harness sitting behind the front legs",
+    "file_size_bytes": 3147058,
+    "image_src": "https://cdn.morrowpet.com/products/chafe-free-front-clip-dog-harness/04_painpoint_comparison.png"
+  },
+  {
+    "file": "03_images/chafe-free-front-clip-dog-harness/05_whats_included_care.png",
+    "handle": "chafe-free-front-clip-dog-harness",
+    "position": 5,
+    "alt_text": "Dog harness, dual-clip training leash and measuring tape sizing guide laid out on a table",
+    "file_size_bytes": 3043948,
+    "image_src": "https://cdn.morrowpet.com/products/chafe-free-front-clip-dog-harness/05_whats_included_care.png"
   },
   {
     "file": "03_images/stainless-steel-slow-feeder-bowl-set/01_hero_white_bg.png",
     "handle": "stainless-steel-slow-feeder-bowl-set",
     "position": 1,
-    "alt_text": "Non-Slip Stainless Steel Slow Feeder Bowl Set for Dogs and Cats - image 1",
+    "alt_text": "Two stainless steel slow feeder bowls with wave and swirl ridges on a white background",
     "file_size_bytes": 1643061,
     "image_src": "https://cdn.morrowpet.com/products/stainless-steel-slow-feeder-bowl-set/01_hero_white_bg.png"
   },
@@ -171,7 +171,7 @@
     "file": "03_images/stainless-steel-slow-feeder-bowl-set/02_lifestyle_scene.png",
     "handle": "stainless-steel-slow-feeder-bowl-set",
     "position": 2,
-    "alt_text": "Non-Slip Stainless Steel Slow Feeder Bowl Set for Dogs and Cats - image 2",
+    "alt_text": "Medium dog eating calmly from a non-slip stainless steel slow feeder bowl on a hardwood floor",
     "file_size_bytes": 2276146,
     "image_src": "https://cdn.morrowpet.com/products/stainless-steel-slow-feeder-bowl-set/02_lifestyle_scene.png"
   },
@@ -179,7 +179,7 @@
     "file": "03_images/stainless-steel-slow-feeder-bowl-set/03_detail_closeup.png",
     "handle": "stainless-steel-slow-feeder-bowl-set",
     "position": 3,
-    "alt_text": "Non-Slip Stainless Steel Slow Feeder Bowl Set for Dogs and Cats - image 3",
+    "alt_text": "Underside view of the removable non-slip silicone ring on a 304 stainless steel slow feeder bowl",
     "file_size_bytes": 2352281,
     "image_src": "https://cdn.morrowpet.com/products/stainless-steel-slow-feeder-bowl-set/03_detail_closeup.png"
   },
@@ -187,7 +187,7 @@
     "file": "03_images/stainless-steel-slow-feeder-bowl-set/04_painpoint_comparison.png",
     "handle": "stainless-steel-slow-feeder-bowl-set",
     "position": 4,
-    "alt_text": "Non-Slip Stainless Steel Slow Feeder Bowl Set for Dogs and Cats - image 4",
+    "alt_text": "Scratched plastic maze bowl compared with a seamless steel slow feeder going into a dishwasher rack",
     "file_size_bytes": 2501325,
     "image_src": "https://cdn.morrowpet.com/products/stainless-steel-slow-feeder-bowl-set/04_painpoint_comparison.png"
   },
@@ -195,7 +195,7 @@
     "file": "03_images/stainless-steel-slow-feeder-bowl-set/05_whats_included_care.png",
     "handle": "stainless-steel-slow-feeder-bowl-set",
     "position": 5,
-    "alt_text": "Non-Slip Stainless Steel Slow Feeder Bowl Set for Dogs and Cats - image 5",
+    "alt_text": "Slow feeder bowl set with silicone spill mat and care instructions for cats and dogs",
     "file_size_bytes": 2140621,
     "image_src": "https://cdn.morrowpet.com/products/stainless-steel-slow-feeder-bowl-set/05_whats_included_care.png"
   }
